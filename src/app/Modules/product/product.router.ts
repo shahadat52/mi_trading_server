@@ -18,6 +18,6 @@ router.get('/:id', auth(USER_ROLE.admin, USER_ROLE.specialManager, USER_ROLE.man
 router.patch('/update/:id', auth(USER_ROLE.admin, USER_ROLE.specialManager),
     productControllers.updateProductData);
 
-router.delete('/', auth(USER_ROLE.admin, USER_ROLE.specialManager, USER_ROLE.manager), productControllers.deleteProduct);
+router.delete('/', auth(USER_ROLE.admin, USER_ROLE.specialManager), productControllers.deleteProduct);
 
 export const productRouters = router;

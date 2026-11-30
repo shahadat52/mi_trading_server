@@ -53,7 +53,7 @@ router.patch(
 
 router.delete(
     '/:id',
-    auth('admin', 'manager', 'specialManager',),
+    auth('admin', 'specialManager',),
     commissionProductControllers.deleteProduct
 );
 
