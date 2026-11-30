@@ -4,4 +4,5 @@ export const USER_ROLE = {
   specialManager: 'specialManager',
   manager: 'manager',
   employee: 'employee',
+  audit: 'audit'
 } as const;
