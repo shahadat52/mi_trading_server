@@ -164,7 +164,7 @@ const bothSalesEntryInDB = async (payload: any) => {
         paymentMethod: payload.paymentMethod,
         amount: salesData.paidAmount,
         isApproved: !isCrossLimitPA,
-        description: salesData.grandTotal === salesData.paidAmount ? 'নগদ পরিশোধ' : 'নগদ জমা',
+        description: salesData.grandTotal === salesData.paidAmount ? `${salesResult[0].invoice} পরিশোধ (${payload.paymentMethod})` : `${salesResult[0].invoice} জমা (${payload.paymentMethod})`,
         date: salesData.date,
         txnBy: payload.createdBy
       }
