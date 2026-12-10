@@ -296,6 +296,7 @@ const getCustomerTxnByIdInDB = async ({ id, startDate, endDate, limit }: any) =>
         amount: 1,
         type: 1,
         date: 1,
+        createdAt: 1,
         description: { $ifNull: ["$description", ""] },
         source: { $literal: "customer" },
       },

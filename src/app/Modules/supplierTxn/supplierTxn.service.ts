@@ -340,7 +340,7 @@ const getSupplierTxnByIdInDB = async (id: any) => {
 
     // ✅ Step 5: final output latest first
     {
-      $sort: { createdAt: -1, _id: -1 },
+      $sort: { _id: -1 },
     },
 
     // ✅ optional cleanup
